@@ -3,11 +3,11 @@
 import { useState } from 'react'
 import Link from 'next/link'
 import { useRouter } from 'next/navigation'
-import { createClient } from '@/lib/supabase/client'
+import { createClient, isSupabaseConfigured } from '@/lib/supabase/client'
 import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
 import { Label } from '@/components/ui/label'
-import { Eye, EyeOff, CheckCircle } from 'lucide-react'
+import { Eye, EyeOff, CheckCircle, AlertTriangle } from 'lucide-react'
 
 export default function SignupPage() {
   const [email, setEmail] = useState('')
@@ -71,11 +71,20 @@ export default function SignupPage() {
     )
   }
 
+  const configured = isSupabaseConfigured()
+
   return (
     <div
       className="min-h-screen flex flex-col items-center justify-center px-4"
       style={{ backgroundColor: '#18181b' }}
     >
+      {!configured && (
+        <div className="w-full max-w-sm mb-4 rounded-lg border px-4 py-3 flex items-start gap-2 text-sm"
+          style={{ backgroundColor: '#2a1a00', borderColor: '#f59e0b', color: '#f59e0b' }}>
+          <AlertTriangle className="h-4 w-4 mt-0.5 shrink-0" />
+          <span>Supabase is not configured. Add your keys to <code>.env.local</code> to enable auth.</span>
+        </div>
+      )}
       {/* Logo */}
       <div className="flex flex-col items-center mb-8">
         <div className="mb-3">
