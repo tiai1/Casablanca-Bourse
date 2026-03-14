@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <rect width="32" height="32" rx="7" fill="#18181b"/>
+  <rect width="32" height="32" rx="7" fill="#3B4FE0" fill-opacity="0.18"/>
+  <!-- T bar -->
+  <rect x="6" y="8" width="20" height="4" rx="1" fill="#3B4FE0"/>
+  <!-- T stem -->
+  <rect x="14" y="12" width="4" height="12" rx="1" fill="#3B4FE0"/>
+  <!-- Arrow/lightning accent -->
+  <path d="M19 15 L24 19.5 L21.5 19.5 L21.5 24 L18.5 24 L18.5 19.5 L16 19.5 Z" fill="#3B4FE0" fill-opacity="0.65"/>
+</svg>

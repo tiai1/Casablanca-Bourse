@@ -9,8 +9,26 @@ const nextConfig: NextConfig = {
       },
     ],
   },
-  // Suppress yahoo-finance2 server-only warnings in client bundle
+  // yahoo-finance2 must run server-side only
   serverExternalPackages: ['yahoo-finance2'],
+
+  // Security headers for production
+  async headers() {
+    return [
+      {
+        source: '/(.*)',
+        headers: [
+          { key: 'X-Frame-Options', value: 'DENY' },
+          { key: 'X-Content-Type-Options', value: 'nosniff' },
+          { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
+          {
+            key: 'Permissions-Policy',
+            value: 'camera=(), microphone=(), geolocation=()',
+          },
+        ],
+      },
+    ]
+  },
 }
 
 export default nextConfig

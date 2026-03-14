@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#18181b"/>
+
+  <!-- Grid lines (subtle) -->
+  <line x1="0" y1="210" x2="1200" y2="210" stroke="#2e2e38" stroke-width="1"/>
+  <line x1="0" y1="420" x2="1200" y2="420" stroke="#2e2e38" stroke-width="1"/>
+  <line x1="400" y1="0" x2="400" y2="630" stroke="#2e2e38" stroke-width="1"/>
+  <line x1="800" y1="0" x2="800" y2="630" stroke="#2e2e38" stroke-width="1"/>
+
+  <!-- Mock chart line -->
+  <polyline
+    points="80,480 200,420 280,440 360,380 440,390 520,310 580,330 660,260 740,280 820,220 900,240 960,180 1050,200 1120,140"
+    fill="none"
+    stroke="#3B4FE0"
+    stroke-width="3"
+    stroke-linejoin="round"
+    stroke-linecap="round"
+    opacity="0.4"
+  />
+
+  <!-- Glow behind logo area -->
+  <circle cx="600" cy="280" r="180" fill="#3B4FE0" fill-opacity="0.06"/>
+
+  <!-- TIAI Logo -->
+  <rect x="516" y="155" width="64" height="64" rx="14" fill="#3B4FE0" fill-opacity="0.18"/>
+  <rect x="516" y="155" width="64" height="64" rx="14" fill="#3B4FE0" fill-opacity="0.1"/>
+  <!-- T bar -->
+  <rect x="524" y="165" width="48" height="9" rx="2" fill="#3B4FE0"/>
+  <!-- T stem -->
+  <rect x="543" y="174" width="10" height="30" rx="2" fill="#3B4FE0"/>
+  <!-- arrow -->
+  <path d="M553 181 L564 190 L559 190 L559 204 L550 204 L550 190 L545 190 Z" fill="#3B4FE0" fill-opacity="0.7"/>
+
+  <!-- App name -->
+  <text x="600" y="266" font-family="Inter, Arial, sans-serif" font-size="48" font-weight="800" fill="#ffffff" text-anchor="middle" letter-spacing="-1">TIAI Markets</text>
+
+  <!-- Tagline -->
+  <text x="600" y="308" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="400" fill="#9ca3af" text-anchor="middle">Professional stock portfolio analysis &amp; management</text>
+
+  <!-- Suite badge -->
+  <rect x="468" y="336" width="264" height="36" rx="18" fill="#1e2a6e" stroke="#3B4FE0" stroke-width="1.5"/>
+  <circle cx="490" cy="354" r="5" fill="#3B4FE0"/>
+  <text x="504" y="359" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#3B4FE0">Part of the TIAI Solutions Suite</text>
+
+  <!-- Bottom bar -->
+  <rect x="0" y="590" width="1200" height="40" fill="#222228"/>
+  <text x="600" y="615" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#6b7280" text-anchor="middle">tiaisolutions.pro  ·  markets.tiaisolutions.pro</text>
+</svg>
